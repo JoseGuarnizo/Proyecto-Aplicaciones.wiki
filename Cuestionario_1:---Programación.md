@@ -22,15 +22,15 @@
 * x(20)[{A,E,O},{6,7,8,9},{BS}]
 * x(20)[{a,e,o},{7,8},{BS}]
 
-## 5. ¿Cuál de las siguientes expresiones retorna un valor igual a FALSE?
+## 5. 7 > 7 retorna un valor igual a FALSE
 
-* 7 > 7 
-* 1+5==9-3
+* Verdadero
+* Falso
 
-## 6. Identifique las características que se debe tomar en consideración para escribir una variable
+## 6. Para escribir una variable siempre se debe iniciar con una letra e incluir espacios en blanco
 
-* Siempre iniciar con una letra e incluir espacios en blanco
-* Siempre iniciar con una letra y no incluir espacios en blanco
+* Verdadero
+* Falso
 
 ## 7. ¿Cuál es el orden correcto de las fases de desarrollo de un programa?
 

@@ -6,7 +6,7 @@
 * José Guarnizo
 * Edisson Torres
 
-##Proyecto Segundo Bimestre
+# Proyecto Segundo Bimestre
 
-##Tema:
+## Tema:
 Construye tu propio Socrative

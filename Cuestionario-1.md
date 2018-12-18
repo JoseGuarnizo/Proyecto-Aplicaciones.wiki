@@ -22,15 +22,17 @@
 * x(20)[{A,E,O},{6,7,8,9},{BS}]
 * x(20)[{a,e,o},{7,8},{BS}]
 
-## 5. 7 > 7 retorna un valor igual a FALSE
+## 5. ¿Para que sirve la Herencia?
 
-* Verdadero
-* Falso
+* Ninguna de las anteriores
+* Para tener una mejor vista
+* Para tomar características y funcionalidades definidas en otras clases.
 
-## 6. Para escribir una variable siempre se debe iniciar con una letra e incluir espacios en blanco
+## 6. Para escribir una variable siempre se debe iniciar
 
-* Verdadero
-* Falso
+* Iniciar con una letra y no incluir espacios en blanco
+* Iniciar con una letra y incluir espacios en blanco
+* Iniciar con espacios en blanco y escribir una letra
 
 ## 7. ¿Cuál es el orden correcto de las fases de desarrollo de un programa?
 

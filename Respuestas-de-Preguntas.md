@@ -1,14 +1,14 @@
-# Cuestionario1: Introducción a la Programación
+# Cuestionario1: 
 
 ## 1. Eficiente
 ## 2. mi_variable=10
 ## 3. Bloque de declaraciones y bloque de instrucciones
 ## 4. x(20)[{a,e,o},{7,8},{BS}]
-## 5. Verdadero
-## 6. Falso
+## 5. Para tomar características y funcionalidades definidas en otras clases
+## 6. Siempre iniciar con una letra y no incluir espacios en blanco
 ## 7. Análisis, Diseño, Codificación, Pruebas e Implementación
 
-# Cuestionario2: Introducción a Base de Datos
+# Cuestionario2: 
 
 ## 1. Falso
 ## 2. Verdadero

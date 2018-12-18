@@ -3,5 +3,10 @@
 
 
 ## Integrantes:
-* Jose Guarnizo
+* José Guarnizo
 * Edisson Torres
+
+##Proyecto Segundo Bimestre
+
+##Tema:
+Construye tu propio Socrative

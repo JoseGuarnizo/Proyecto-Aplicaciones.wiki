@@ -17,3 +17,13 @@
 ## 5. Base de Datos
 ## 6. Modelo relacional de datos
 ## 7. Conjunto de datos persistentes que son utilizados en los sistemas automatizados de alguna empresa
+
+# Cuestionario3:
+
+## 1. Progresista
+## 2. Oswaldo Hurtado
+## 3. Verdadero
+## 4. Verdadero
+## 5. Falso
+## 6. 10 de agosto de 1809
+## 7. Luis Corderos
